@@ -17,7 +17,7 @@ spec:
       - name: ghcr-secret
       containers:
       - name: grade-submission-api
-        image : ghcr.io/ms2808799-ops/kubernetes-cicd-tutorial:latest
+        image : ghcr.io/ms2808799-ops/kubernetes-cicd-tutorial:0a4e268f1651e16eb8e7fc36542e132fd3207f16
         ports:
         - containerPort: 3000
         resources:
